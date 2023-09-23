@@ -22,3 +22,5 @@ This is a test to see how the files look when I clone them (`git clone <usual-gh
 
 ![SameKidSameDress](/assets/4093/79d3ca0a-b691-4608-9ae3-783158850470)
 
+Maybe you want to see [[Another Page]]
+
