@@ -1,0 +1,3 @@
+# Just Testing MediaWiki format
+
+Some additional text.
